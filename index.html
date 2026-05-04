@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Indah | Bersinar Kembali</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background -->
+    <div class="stars-container" id="starsContainer"></div>
+    <div class="flash-overlay" id="flashOverlay"></div>
+    <div class="glow-orb" id="orb1"></div>
+
+    <div class="glow-orb" id="orb2"></div>
+
+    <!-- Music Player -->
+    <audio id="bgMusic" loop>
+        <source src="musik/ssstik.io_1777874331388.mp3" type="audio/mpeg">
+    </audio>
+
+    <main class="app-container">
+        <!-- Page 1: Hero -->
+        <section class="page active" id="page1">
+            <div class="page-content">
+                <h1 class="animate-text">Halo, <span>Indah</span>.</h1>
+                <p class="animate-text">Aku tau hari-harimu mungkin terasa sedikit berat belakangan ini...</p>
+                <button class="next-btn" onclick="nextPage(2)">Lanjut <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+        <!-- Page 2: Beauty -->
+        <section class="page" id="page2">
+            <div class="page-content">
+                <div class="glass-card">
+                    <i class="fas fa-sparkles icon-top"></i>
+                    <h2>Kamu Sangat Cantik</h2>
+                    <p>Indah, jangan pernah lupa kalau kamu itu perempuan yang luar biasa cantik. Bukan cuma wajahmu, tapi hatimu yang kuat itu yang bikin kamu spesial.</p>
+                    <p>Jangan biarkan siapapun bikin kamu ngerasa kurang ya?</p>
+                    <button class="next-btn" onclick="nextPage(3)">Ada lagi... <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 3: Healing -->
+        <section class="page" id="page3">
+            <div class="page-content">
+                <div class="quote-box">
+                    <i class="fas fa-quote-left"></i>
+                    <blockquote>
+                        "Tersenyumlah, bukan karena semuanya baik-baik saja, tapi karena kamu cukup kuat untuk melewati segalanya."
+                    </blockquote>
+                    <p class="author">— Semangat buat Indah</p>
+                </div>
+                <button class="next-btn" onclick="nextPage(4)">Kejutan buat kamu <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+        <!-- Page 4: Surprise -->
+        <section class="page" id="page4">
+            <div class="page-content">
+                <div class="reveal-container">
+                    <h3>Klik di bawah ini, khusus buat kamu...</h3>
+                    <button id="magicBtn" class="magic-btn">
+                        <span class="btn-text">Buka Hatimu ✨</span>
+                        <span class="btn-glow"></span>
+                    </button>
+                </div>
+
+                <!-- Hidden Content -->
+                <div id="secretMessage" class="secret-message hidden">
+                    <div class="message-inner">
+                        <div class="photo-placeholder">
+                            <img src="photo.png" alt="Special Image">
+                        </div>
+
+                        <h4>Jangan Galau Lagi, Indah...</h4>
+                        <p>Mungkin sekarang kamu ngerasa agak sepi, tapi inget ya, ada aku di sini yang bakal selalu jadi tempat cerita kamu. Kapanpun kamu butuh, aku siap dengerin.</p>
+                        <p>Aku nggak mau liat kamu sedih. Teruslah bersinar, Indah.</p>
+                        <div class="heart">❤️</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/ScrollTrigger.min.js"></script>
+
+    <script src="script.js?v=2"></script>
+    <script>
+        // Ensure body fades in
+        gsap.to('body', { opacity: 1, duration: 1 });
+    </script>
+</body>
+</html>
+
